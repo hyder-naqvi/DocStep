@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "type": "module",
-  "homepage": "https://hyder-naqvi.github.io/DocStep",
+  "homepage": "https://docstep.netlify.app",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
